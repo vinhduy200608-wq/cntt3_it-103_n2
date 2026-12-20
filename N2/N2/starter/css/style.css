@@ -1,0 +1,48 @@
+/* Bài N2: viết các quy tắc ở đây (xem đề). */
+
+/* Thân trang */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #262626;
+    background-color: #f7f9f4;
+}
+
+/* Tên cửa hàng */
+.site-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f5f3a;
+}
+
+/* Liên kết điều hướng */
+nav a {
+    color: #1f5f3a;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* Tiêu đề bảng */
+th {
+    text-align: left;
+    color: #1d3d2a;
+    background-color: #e3efe6;
+}
+
+/* Giá trong bảng */
+table .price {
+    font-weight: 700;
+    color: #9c3b16;
+}
+
+/* Hàng hết hàng */
+.sold-out {
+    color: #5c5c5c;
+    text-decoration: line-through;
+}
+
+/* Giá của hàng hết hàng */
+.sold-out .price {
+    color: #9c3b16;
+    font-weight: 700;
+}
